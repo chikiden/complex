@@ -1,0 +1,16 @@
+меняет вводимые данные наоборт
+jopa = input()
+
+a = []
+
+for i in jopa:
+    a += i
+
+a.reverse()
+
+b = ""
+
+for i in a:
+    b += i
+
+print(b)
